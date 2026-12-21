@@ -1,8 +1,26 @@
 {
-  "actualizado": "2026-12-20T08:55:06.105Z",
+  "actualizado": "2026-12-21T09:55:42.896Z",
   "fuente": "https://www.fbm.es/resultados-club-20677/highstep-academy",
-  "total": 35,
+  "total": 36,
   "resultados": [
+    {
+      "categoria": "2ª Div Aut Masc BRONCE - PRIMERA FASE - GRUPO 1",
+      "jornada": "Jornada 8 - 20/12/2026",
+      "fecha": "20/12/2026",
+      "equipoLocal": "C.B. MORATALAZ LA ESTRELLA",
+      "puntosLocal": 69,
+      "equipoVisitante": "HA BASKET",
+      "puntosVisitante": 35,
+      "campo": "JOSE LUIS FERNANDEZ CANO, PABELLONHACIENDA DE PAVONES, 223, Madrid",
+      "equipoHA": "HA BASKET",
+      "rival": "C.B. MORATALAZ LA ESTRELLA",
+      "condicion": "visitante",
+      "resultadoHA": 35,
+      "resultadoRival": 69,
+      "balance": "derrota",
+      "escudoLocal": "https://www.fbm.es/imagenes/clubes/15055/logo.jpg",
+      "escudoVisitante": "https://www.fbm.es/imagenes/clubes/20677/logo.jpg"
+    },
     {
       "categoria": "Cadete Masc. Pref. - PRIMERA 3ª DIVISION - GRUPO 3",
       "jornada": "Jornada 9 - 20/12/2026",
